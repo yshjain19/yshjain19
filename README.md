@@ -33,8 +33,7 @@ Designed with a clean layout and responsive design for better user experience.
 ---
 
 ## GitHub Stats
-https://github-readme-stats.vercel.app/api?username=yshjain19&show_icons=true&theme=default
-
+![Git stats](https://github-readme-stats.vercel.app/api?username=yshjain19&show_icons=true&theme=default)
 ---
 
 ## Contact
