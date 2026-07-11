@@ -125,48 +125,5 @@ Features
 
 </p>
 
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🌐 Connect With Me
-
-<p align="left">
-
-<a href="mailto:Yshjain19@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-<a href="https://www.linkedin.com/in/yash-jain-6b6647320/">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
-
-</p>
-
-<p align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=500&lines=Keep+Learning!;Keep+Building!;Happy+Coding!+🚀" />
 
 </p>
