@@ -1,129 +1,99 @@
-<h1 align="center">Hi 👋, I'm Yash Jain</h1>
+# Hi, I'm Yash Jain
 
-<h3 align="center">
-A Passionate Full Stack Developer from India 🇮🇳
-</h3>
+## Backend Developer | B.Tech CSE Student
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Web+Developer;Backend+Developer;JavaScript+Enthusiast;Learning+Node.js+%26+Express.js;Future+Full+Stack+Developer" alt="Typing SVG" />
-</p>
+I am a B.Tech Computer Science student with a strong interest in Backend Development and Full Stack Web Development. I enjoy building real-world applications, learning new technologies, and improving my problem-solving skills through projects and consistent practice.
+
+Currently, I am focusing on Node.js, Express.js, MongoDB, REST APIs, authentication, and writing clean, maintainable code.
 
 ---
 
-## 🚀 About Me
+## Tech Stack
 
-- 🌱 Currently learning **Node.js, Express.js & MongoDB**
-- 💻 Building Full Stack Web Applications
-- 🔥 Improving Problem Solving Skills
-- 🎯 Goal: Become a Full Stack Developer
-- 📚 Learning something new every day
+### Languages
+- JavaScript
+- C
+- C++
 
----
-
-## 💻 Tech Stack
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,mongodb,git,github,vscode" />
-
-</p>
-
----
-
-# 📂 Projects
-
-## 🏡 Airbnb Clone
-
-A full-stack Airbnb-inspired web application where users can:
-
-- Create Listings
-- Upload Property Images
-- Edit & Delete Listings
-- User Authentication
-- Login & Signup
-- Flash Messages
-- Responsive UI
-- MongoDB Database
-
-**Tech Used**
-
+### Frontend
 - HTML
 - CSS
-- JavaScript
+- Bootstrap
+- EJS
+
+### Backend
 - Node.js
 - Express.js
+- REST APIs
+- MVC Architecture
+
+### Database
 - MongoDB
-- EJS
-- Passport.js
+- Mongoose
+
+### Tools
+- Git
+- GitHub
+- Postman
+- VS Code
 
 ---
 
-## 🎨 CSS Mini Project – Sidebar UI
+## Projects
 
-My first HTML & CSS project.
+### Airbnb Clone
+A full-stack web application inspired by Airbnb.
 
-Features
+Features:
+- User Authentication
+- CRUD Operations
+- Reviews and Ratings
+- Image Upload
+- Session Management
+- Flash Messages
+- Responsive UI
 
-- Responsive Sidebar
-- Toggle Menu
-- Navigation Menu
-- Social Media Icons
-- Clean UI
-
----
-
-## 🌍 Country Info Finder
-
-A JavaScript project using REST API.
-
-Features
-
-- Search Countries
-- Population
-- Region
-- Capital
-- Country Flag
+**Tech Stack:** Node.js, Express.js, MongoDB, Mongoose, EJS, Bootstrap
 
 ---
 
-## 🌐 Portfolio Website
-
-My personal portfolio website to showcase my skills and projects.
-
-Features
-
-- Responsive Design
-- Clean UI
-- Projects Section
-- Contact Section
+### Spotify Clone
+A responsive music player interface built using HTML, CSS, and JavaScript.
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
-
-</p>
+### Simon Says Game
+A browser-based memory game developed using JavaScript and DOM manipulation.
 
 ---
 
-# 🏆 GitHub Trophy
+### CSS Mini Project
+A responsive sidebar navigation interface built using HTML and CSS.
 
-<p align="center">
+---
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=algolia&margin-w=15"/>
+## Currently Learning
 
-</p>
+- Advanced Express.js
+- Authentication and Authorization
+- MongoDB Optimization
+- REST API Development
+- Deployment
 
+---
 
-</p>
+## Goals
+
+- Become a Backend Developer
+- Build scalable web applications
+- Improve Data Structures and Algorithms
+- Contribute to Open Source
+- Secure a Software Development Internship
+
+---
+
+## Connect with Me
+
+GitHub: https://github.com/yshjain19
+
+LinkedIn: Add your LinkedIn profile here
