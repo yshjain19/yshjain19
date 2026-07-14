@@ -96,4 +96,4 @@ A responsive sidebar navigation interface built using HTML and CSS.
 
 GitHub: https://github.com/yshjain19
 
-LinkedIn: Add your LinkedIn profile here
+LinkedIn: https://www.linkedin.com/in/yash-jain-6b6647320/
