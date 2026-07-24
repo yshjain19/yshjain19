@@ -1,99 +1,144 @@
-# Hi, I'm Yash Jain
+# Hi, I'm Yash Jain 👋
 
-## Backend Developer | B.Tech CSE Student
+## Full Stack Web Developer | Backend-Focused | B.Tech CSE Student
 
-I am a B.Tech Computer Science student with a strong interest in Backend Development and Full Stack Web Development. I enjoy building real-world applications, learning new technologies, and improving my problem-solving skills through projects and consistent practice.
+I'm a B.Tech Computer Science & Engineering student passionate about building scalable, secure, and user-friendly web applications. My primary interest lies in **Backend Development**, while I also enjoy developing complete full-stack applications using modern JavaScript technologies.
 
-Currently, I am focusing on Node.js, Express.js, MongoDB, REST APIs, authentication, and writing clean, maintainable code.
-
----
-
-## Tech Stack
-
-### Languages
-- JavaScript
-- C
-- C++
-
-### Frontend
-- HTML
-- CSS
-- Bootstrap
-- EJS
-
-### Backend
-- Node.js
-- Express.js
-- REST APIs
-- MVC Architecture
-
-### Database
-- MongoDB
-- Mongoose
-
-### Tools
-- Git
-- GitHub
-- Postman
-- VS Code
+I have hands-on experience building real-world projects with **Node.js, Express.js, MongoDB, SQL, and REST APIs**, and I'm continuously improving my skills in software development, clean architecture, and problem-solving.
 
 ---
 
-## Projects
+# 🚀 Tech Stack
 
-### Airbnb Clone
-A full-stack web application inspired by Airbnb.
+## Languages
 
-Features:
-- User Authentication
-- CRUD Operations
-- Reviews and Ratings
-- Image Upload
-- Session Management
-- Flash Messages
-- Responsive UI
+* JavaScript (ES6+)
+* C
+* C++
 
-**Tech Stack:** Node.js, Express.js, MongoDB, Mongoose, EJS, Bootstrap
+## Frontend
+
+* HTML5
+* CSS3
+* Bootstrap
+* EJS
+* Responsive Web Design
+
+## Backend
+
+* Node.js
+* Express.js
+* REST APIs
+* MVC Architecture
+* Passport.js Authentication
+* Express Session
+* Connect Flash
+
+## Database
+
+* MongoDB
+* Mongoose
+* SQL (MySQL)
+
+## Cloud & Deployment
+
+* Cloudinary (Image Storage)
+* Render
+
+## Tools
+
+* Git
+* GitHub
+* Postman
+* VS Code
+* npm
 
 ---
 
-### Spotify Clone
+# 💼 Featured Projects
+
+## PrestigeStay (Airbnb Clone)
+
+A full-stack vacation rental platform inspired by Airbnb, where users can browse, create, edit, and manage property listings.
+
+### Key Features
+
+* Secure User Authentication (Passport.js)
+* Authorization & Protected Routes
+* CRUD Operations for Listings
+* Reviews & Ratings System
+* Cloudinary Image Uploads
+* Session Management
+* Flash Messages
+* Form Validation
+* MVC Architecture
+* Responsive UI
+* RESTful Routing
+
+**Tech Stack:** Node.js, Express.js, MongoDB, Mongoose, EJS, Bootstrap, Passport.js, Cloudinary
+
+**Live Demo:** https://prestigestay.onrender.com/listings
+
+**GitHub Repository:** https://github.com/yshjain19/Airbnb
+
+---
+
+## Spotify Clone
+
 A responsive music player interface built using HTML, CSS, and JavaScript.
 
----
-
-### Simon Says Game
-A browser-based memory game developed using JavaScript and DOM manipulation.
+**Tech Stack:** HTML, CSS, JavaScript
 
 ---
 
-### CSS Mini Project
-A responsive sidebar navigation interface built using HTML and CSS.
+## Simon Says Game
+
+A browser-based memory game demonstrating DOM manipulation and JavaScript event handling.
+
+**Tech Stack:** HTML, CSS, JavaScript
 
 ---
 
-## Currently Learning
+## CSS Mini Project
 
-- Advanced Express.js
-- Authentication and Authorization
-- MongoDB Optimization
-- REST API Development
-- Deployment
+A responsive sidebar navigation interface built with modern CSS.
+
+**Tech Stack:** HTML, CSS
 
 ---
 
-## Goals
+# 📚 Currently Learning
 
-- Become a Backend Developer
-- Build scalable web applications
-- Improve Data Structures and Algorithms
-- Contribute to Open Source
-- Secure a Software Development Internship
+* React.js
+* Next.js
+* Advanced Express.js
+* Authentication & Authorization
+* MongoDB Performance Optimization
+* REST API Design
+* Data Structures & Algorithms
+* Deployment Best Practices
 
 ---
 
-## Connect with Me
+# 🎯 Career Goals
 
-GitHub: https://github.com/yshjain19
+* Become a Backend / Full Stack Developer
+* Build scalable production-ready applications
+* Master Data Structures & Algorithms
+* Contribute to Open Source
+* Secure a Software Development Internship
+* Continuously learn modern web technologies
 
-LinkedIn: https://www.linkedin.com/in/yash-jain-6b6647320/
+---
+
+# 📫 Connect With Me
+
+**Email:** [yshjain19@gmail.com](mailto:yshjain19@gmail.com)
+
+**GitHub:** https://github.com/yshjain19
+
+**LinkedIn:** https://www.linkedin.com/in/yash-jain-6b6647320/
+
+---
+
+⭐ *Always learning, always building, and always striving to write clean, efficient, and scalable code.*
