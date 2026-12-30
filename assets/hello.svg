@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="226" viewBox="0 0 480 226">
+<style>
+@keyframes wave{0%,35%,100%{transform:rotate(0)}8%,24%{transform:rotate(14deg)}16%,30%{transform:rotate(-10deg)}}
+.arm{transform-origin:295px 115px;animation:wave 3s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.09)}}
+.eyes{transform-origin:240px 66px;animation:blink 3.4s infinite}
+@keyframes type{0%,48%,100%{width:0}17%,39%{width:390px}}
+.line{animation:type 10s steps(30) infinite}
+.second{animation-delay:-5s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#64748b"/><stop offset="1" stop-color="#293549"/></linearGradient>
+<clipPath id="a"><rect class="line" x="48" y="189" width="390" height="36"/></clipPath>
+<clipPath id="b"><rect class="line second" x="48" y="189" width="0" height="36"/></clipPath>
+</defs>
+<circle cx="240" cy="91" r="82" fill="#27314a"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M163 48l-13 12 13 12m26-24 13 12-13 12m-8-31-10 38" fill="none" stroke="#61e2df" stroke-width="5"/>
+<path d="M292 21v16m-8-8h16m36 52v12m-6-6h12" stroke="#ffc857" stroke-width="4"/>
+<path d="M191 150v-20q0-31 49-31t49 31v20" fill="#7065ed" stroke="#17192c" stroke-width="4"/>
+<g class="arm">
+<path d="M275 121q27 21 31-38" stroke="#7065ed" stroke-width="20" fill="none"/>
+<path d="M299 86l-7-12q-3-8 4-6l5 5-2-18q0-6 6-3l3 14 2-18q3-5 6 0v19l5-13q5-4 6 2l-4 21q-2 13-16 13Z" fill="#f1aa73" stroke="#351e27" stroke-width="2"/>
+</g>
+<rect x="228" y="83" width="24" height="29" rx="10" fill="#ce7c52"/>
+<rect x="202" y="56" width="76" height="22" rx="10" fill="#eb9663"/>
+<rect x="208" y="23" width="64" height="78" rx="29" fill="#ffbd86"/>
+<path d="M208 65Q192 24 219 21Q239 0 274 21L266 24Q286 29 272 65L264 42Q242 54 219 42Z" fill="#171622"/>
+<g class="eyes" fill="#291d2b"><ellipse cx="227" cy="66" rx="3.4" ry="5"/><ellipse cx="253" cy="66" rx="3.4" ry="5"/></g>
+<path d="M220 57l10-2m20 0 10 2M231 81q9 9 18 0" stroke="#502c2c" stroke-width="3" fill="none"/>
+<path d="M172 116h136l-9 53H181Z" fill="url(#metal)" stroke="#aabbd1" stroke-width="3"/>
+<path d="M163 170h154l-6 7H169Z" fill="#b9c8da"/>
+<path d="M230 138l-6 6 6 6m20-12 6 6-6 6m-7-15-6 18" fill="none" stroke="white" stroke-width="3"/>
+</g>
+<g text-anchor="middle" font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#ff387e">
+<text x="240" y="214" clip-path="url(#a)">Hi, I'm Yash Jain!</text>
+<text x="240" y="214" clip-path="url(#b)">Full-stack developer</text>
+</g></svg>

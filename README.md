@@ -1,12 +1,38 @@
-# Hi, I'm Yash Jain 👋
+<div align="center">
+<img src="./assets/top.svg" width="420" alt="Red upper half of a ball">
+<details>
+<summary><strong>open this</strong></summary>
+<div align="center">
+<img src="./assets/hello.svg" width="420" alt="Hi, I'm Yash Jain! Full-stack developer">
+<br>
+<strong>Yash Jain · Backend &amp; full-stack development</strong>
+<br>
+B.Tech CSE ’28 · Indore, India
+<br><br>
+<a href="https://www.linkedin.com/in/yash-jain-6b6647320/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:yshjain19@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Yash"></a>
+<a href="https://github.com/yshjain19?tab=repositories"><img src="https://img.shields.io/badge/Projects-242938?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories"></a>
+</div>
+<br>
+<details open>
+<summary><strong>About me</strong></summary>
 
-**Full-stack developer focused on backend engineering · B.Tech CSE, Class of 2028 · Indore, India**
+I build web apps with Node.js and Express. On [SVVV Notes](https://svvv-notes.onrender.com/), I work on how students request, share and discover study material.
 
-I build web apps with JavaScript, Node.js and Express. My favorite part is figuring out how people use a product and designing the data model and APIs around that workflow.
+I'm open to **backend and full-stack internships**. [yshjain19@gmail.com](mailto:yshjain19@gmail.com)
 
-I'm open to **backend and full-stack internships**. [Email me](mailto:yshjain19@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yash-jain-6b6647320/)
+~~~js
+const yash = {
+  languages: ["JavaScript", "C", "C++", "SQL"],
+  stack: ["Node.js", "Express", "React", "MongoDB", "PostgreSQL"],
+  learning: ["API design", "MongoDB query performance", "DSA"]
+}
+~~~
 
-## Featured projects
+</details>
+<details>
+<summary><strong>Featured projects</strong> · SVVV Notes, All Courier Services, PrestigeStay</summary>
+<div align="left">
 
 ### [SVVV Notes](https://svvv-notes.onrender.com/) · [Source](https://github.com/yshjain19/SVVV_Notes)
 
@@ -26,7 +52,16 @@ Hosts can publish vacation rentals, upload photos and manage their own listings.
 
 **Built with** Node.js, Express, MongoDB, Mongoose, Passport.js, Cloudinary and Bootstrap
 
-## Tools and technologies
+### Smaller projects
+
+- [University Finder](https://github.com/yshjain19/University-Finder) — Search for universities by country using a public API and Axios.
+- [Simon Says](https://github.com/yshjain19/Simon-Says-Game) — Repeat a growing sequence of colors in a browser memory game.
+- [Spotify UI](https://github.com/yshjain19/Spotify-clone) and [CSS sidebar](https://github.com/yshjain19/CSS-Mini-project) — Responsive layouts built with HTML and CSS.
+
+</div>
+</details>
+<details>
+<summary><strong>Tools and technologies</strong></summary>
 
 | Area | What I use |
 | --- | --- |
@@ -36,10 +71,18 @@ Hosts can publish vacation rentals, upload photos and manage their own listings.
 | Frontend | React, EJS, HTML, CSS, Bootstrap |
 | Development and deployment | Git, GitHub, Postman, npm, VS Code, Render, Cloudinary |
 
-## Smaller projects
+</details>
+<details open>
+<summary><strong>GitHub stats</strong></summary>
+<br>
+<img src="./assets/terminal.svg" width="408" alt="30 Dec 2026 — 12 public repositories, 2 stars received, 1 follower">
+</details>
+<details open>
+<summary><strong>Recent activity</strong></summary>
 
-- [University Finder](https://github.com/yshjain19/University-Finder) — Search for universities by country using a public API and Axios.
-- [Simon Says](https://github.com/yshjain19/Simon-Says-Game) — Repeat a growing sequence of colors in a browser memory game.
-- [Spotify UI](https://github.com/yshjain19/Spotify-clone) and [CSS sidebar](https://github.com/yshjain19/CSS-Mini-project) — Responsive layouts built with HTML and CSS.
+[SVVV Notes](https://github.com/yshjain19/SVVV_Notes/commits/) · [Courier Services](https://github.com/yshjain19/Courier-Services/commits/)
 
-I'm currently working on API design, MongoDB query performance, and data structures and algorithms.
+</details>
+</details>
+<img src="./assets/bottom.svg" width="420" alt="White lower half of the ball">
+</div>
