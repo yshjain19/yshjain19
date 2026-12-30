@@ -1,144 +1,45 @@
 # Hi, I'm Yash Jain 👋
 
-## Full Stack Web Developer | Backend-Focused | B.Tech CSE Student
+**Full-stack developer focused on backend engineering · B.Tech CSE, Class of 2028 · Indore, India**
 
-I'm a B.Tech Computer Science & Engineering student passionate about building scalable, secure, and user-friendly web applications. My primary interest lies in **Backend Development**, while I also enjoy developing complete full-stack applications using modern JavaScript technologies.
+I build web apps with JavaScript, Node.js and Express. My favorite part is figuring out how people use a product and designing the data model and APIs around that workflow.
 
-I have hands-on experience building real-world projects with **Node.js, Express.js, MongoDB, SQL, and REST APIs**, and I'm continuously improving my skills in software development, clean architecture, and problem-solving.
+I'm open to **backend and full-stack internships**. [Email me](mailto:yshjain19@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yash-jain-6b6647320/)
 
----
+## Featured projects
 
-# 🚀 Tech Stack
+### [SVVV Notes](https://svvv-notes.onrender.com/) · [Source](https://github.com/yshjain19/SVVV_Notes)
 
-## Languages
+I built SVVV Notes so students at my university can share study material. When a subject is missing, students can request notes, upload a PDF to fulfil a request, or message a classmate directly.
 
-* JavaScript (ES6+)
-* C
-* C++
+**Built with** Node.js, Express, MongoDB, EJS, Passport.js and Cloudinary
 
-## Frontend
+### [All Courier Services](https://courierservice.bitbros.in/) · [Source](https://github.com/yshjain19/Courier-Services)
 
-* HTML5
-* CSS3
-* Bootstrap
-* EJS
-* Responsive Web Design
+Customers in Indore can send a courier enquiry with their name, phone number and destination PIN code. The owner can review enquiries in one inbox and follow up with customers.
 
-## Backend
+**Built with** Node.js, Express, PostgreSQL, EJS and Google Sign-In
 
-* Node.js
-* Express.js
-* REST APIs
-* MVC Architecture
-* Passport.js Authentication
-* Express Session
-* Connect Flash
+### [PrestigeStay](https://prestigestay.onrender.com/listings) · [Source](https://github.com/yshjain19/Prestige_stay)
 
-## Database
+Hosts can publish vacation rentals, upload photos and manage their own listings. Visitors can browse properties and signed-in guests can leave ratings and reviews.
 
-* MongoDB
-* Mongoose
-* SQL (MySQL)
+**Built with** Node.js, Express, MongoDB, Mongoose, Passport.js, Cloudinary and Bootstrap
 
-## Cloud & Deployment
+## Tools and technologies
 
-* Cloudinary (Image Storage)
-* Render
+| Area | What I use |
+| --- | --- |
+| Languages | JavaScript, C, C++, SQL |
+| Backend | Node.js, Express, REST APIs, Passport.js, session-based authentication |
+| Data | MongoDB, Mongoose, PostgreSQL, MySQL |
+| Frontend | React, EJS, HTML, CSS, Bootstrap |
+| Development and deployment | Git, GitHub, Postman, npm, VS Code, Render, Cloudinary |
 
-## Tools
+## Smaller projects
 
-* Git
-* GitHub
-* Postman
-* VS Code
-* npm
+- [University Finder](https://github.com/yshjain19/University-Finder) — Search for universities by country using a public API and Axios.
+- [Simon Says](https://github.com/yshjain19/Simon-Says-Game) — Repeat a growing sequence of colors in a browser memory game.
+- [Spotify UI](https://github.com/yshjain19/Spotify-clone) and [CSS sidebar](https://github.com/yshjain19/CSS-Mini-project) — Responsive layouts built with HTML and CSS.
 
----
-
-# 💼 Featured Projects
-
-## PrestigeStay (Airbnb Clone)
-
-A full-stack vacation rental platform inspired by Airbnb, where users can browse, create, edit, and manage property listings.
-
-### Key Features
-
-* Secure User Authentication (Passport.js)
-* Authorization & Protected Routes
-* CRUD Operations for Listings
-* Reviews & Ratings System
-* Cloudinary Image Uploads
-* Session Management
-* Flash Messages
-* Form Validation
-* MVC Architecture
-* Responsive UI
-* RESTful Routing
-
-**Tech Stack:** Node.js, Express.js, MongoDB, Mongoose, EJS, Bootstrap, Passport.js, Cloudinary
-
-**Live Demo:** https://prestigestay.onrender.com/listings
-
-**GitHub Repository:** https://github.com/yshjain19/Airbnb
-
----
-
-## Spotify Clone
-
-A responsive music player interface built using HTML, CSS, and JavaScript.
-
-**Tech Stack:** HTML, CSS, JavaScript
-
----
-
-## Simon Says Game
-
-A browser-based memory game demonstrating DOM manipulation and JavaScript event handling.
-
-**Tech Stack:** HTML, CSS, JavaScript
-
----
-
-## CSS Mini Project
-
-A responsive sidebar navigation interface built with modern CSS.
-
-**Tech Stack:** HTML, CSS
-
----
-
-# 📚 Currently Learning
-
-* React.js
-* Next.js
-* Advanced Express.js
-* Authentication & Authorization
-* MongoDB Performance Optimization
-* REST API Design
-* Data Structures & Algorithms
-* Deployment Best Practices
-
----
-
-# 🎯 Career Goals
-
-* Become a Backend / Full Stack Developer
-* Build scalable production-ready applications
-* Master Data Structures & Algorithms
-* Contribute to Open Source
-* Secure a Software Development Internship
-* Continuously learn modern web technologies
-
----
-
-# 📫 Connect With Me
-
-**Email:** [yshjain19@gmail.com](mailto:yshjain19@gmail.com)
-
-**GitHub:** https://github.com/yshjain19
-
-**LinkedIn:** https://www.linkedin.com/in/yash-jain-6b6647320/
-
----
-
-⭐ *Always learning, always building, and always striving to write clean, efficient, and scalable code.*
+I'm currently working on API design, MongoDB query performance, and data structures and algorithms.
