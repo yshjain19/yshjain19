@@ -75,7 +75,7 @@ Hosts can publish vacation rentals, upload photos and manage their own listings.
 <details open>
 <summary><strong>GitHub stats</strong></summary>
 <br>
-<img src="./assets/terminal.svg" width="408" alt="30 Dec 2026 — 12 public repositories, 2 stars received, 1 follower">
+<img src="./assets/terminal.svg" width="408" alt="Public repositories, followers and stars on original repositories. Updated every six hours.">
 </details>
 <details open>
 <summary><strong>Recent activity</strong></summary>
