@@ -86,3 +86,10 @@ Hosts can publish vacation rentals, upload photos and manage their own listings.
 </details>
 <img src="./assets/bottom.svg" width="420" alt="White lower half of the ball">
 </div>
+
+<p align="center">
+  <strong>Help build SVVV Notes</strong><br>
+  <a href="https://github.com/yshjain19/SVVV_Notes/issues/8">Chat with AI</a> ·
+  <a href="https://github.com/yshjain19/SVVV_Notes/issues/7">AI note search</a> ·
+  <a href="https://github.com/yshjain19/SVVV_Notes/labels/good%20first%20issue">First contributions</a>
+</p>
